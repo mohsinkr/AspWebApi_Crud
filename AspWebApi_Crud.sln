@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspWebApi_Crud", "AspWebApi_Crud\AspWebApi_Crud.csproj", "{AAC08CC9-ABFC-4031-BF69-5CAD2587DA7B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AAC08CC9-ABFC-4031-BF69-5CAD2587DA7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAC08CC9-ABFC-4031-BF69-5CAD2587DA7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAC08CC9-ABFC-4031-BF69-5CAD2587DA7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAC08CC9-ABFC-4031-BF69-5CAD2587DA7B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {00C84B9B-051A-4BE6-8777-FF585DABB2DE}
+	EndGlobalSection
+EndGlobal
